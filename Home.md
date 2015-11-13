@@ -1,1 +1,1 @@
-Welcome to the chassis-lib wiki!
+Please see the links on the right for more detail.
