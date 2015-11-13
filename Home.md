@@ -1,1 +1,1 @@
-Please see the links on the right for more detail.
+Please see the links on the right for detail about specific subject areas.
