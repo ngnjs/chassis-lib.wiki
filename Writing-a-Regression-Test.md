@@ -1,5 +1,3 @@
-# Writing a Regression Test
-
 #### Why?
 
 For any number of reasons, it can be hard to recreate an issue experienced by someone else. If nothing else, the process can sometimes be time consuming. Using regression tests can ease this problem, since they can illustrate the problem.
