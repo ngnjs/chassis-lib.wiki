@@ -29,7 +29,7 @@ test('Regression', function (t) {
 })
 ```
 
-The test above basically says adding 1+1 should equal 2. That's what the code _should_ do, but currently doesn't. When we run this test, it will not pass. When you submit this as a PR, it will get our attention.  It gives us an example of what the expectation is, where to look in the code, etc. We would then fix the offending code, i.e.
+The test above basically says adding 1+1 should equal 2. That's what the code _should_ do, but currently doesn't. When we run this test (or when it runs on Travis CI), it will not pass. When you submit this as a PR, this will get our attention. To distinguish between a normal PR and a regression PR, please leave a comment on your PR (remember it will fail to pass CI tests, _which is OK_). It gives us an example of what the expectation is, where to look in the code, etc. We would then fix the offending code, i.e.
 
 ```js
 window.add = function (a, b) {
